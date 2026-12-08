@@ -14,6 +14,9 @@ export const navLinks = [
 export const workshops = [{
   title: "API's For DATA - A Beginners Workshop",
   youtubeId: 'SN1mOhp1eck'
+}, {
+  title: 'SQL to ML: The Complete Data Pipeline',
+  youtubeId: 'yAfTignYb7w'
 }];
 
 export const workshopPage = {
