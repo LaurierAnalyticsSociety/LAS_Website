@@ -30,7 +30,7 @@ export function Workshops() {
             {workshops.map((workshop) => (
               <article key={workshop.youtubeId} aria-labelledby={`workshop-${workshop.youtubeId}`} className="overflow-hidden border border-paper/10 bg-panel">
                 <div className="flex flex-wrap items-center justify-between gap-5 border-b border-paper/10 px-4 py-5 sm:px-8 sm:py-6">
-                  <h3 id={`workshop-${workshop.youtubeId}`} className="whitespace-nowrap font-display text-[clamp(0.875rem,3.6vw,1.875rem)] leading-[1.2] text-paper">{workshop.title}</h3>
+                  <h3 id={`workshop-${workshop.youtubeId}`} className="font-display text-[clamp(0.875rem,3.6vw,1.875rem)] leading-[1.2] text-paper">{workshop.title}</h3>
                   <a className="inline-flex min-h-11 shrink-0 items-center gap-2 text-sm text-cyan transition-colors duration-150 hover:text-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan" href={`https://www.youtube.com/watch?v=${workshop.youtubeId}`} target="_blank" rel="noopener noreferrer">
                     <Play className="h-3.5 w-3.5" aria-hidden="true" /> Watch on YouTube<span className="sr-only"> (opens in a new tab)</span>
                   </a>
